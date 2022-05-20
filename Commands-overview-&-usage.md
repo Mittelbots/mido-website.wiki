@@ -36,12 +36,7 @@
 ### 📌 /resetcount
 > If you have problems with the bot and buttons don't work as usual try this command and may fix it by yourself.
 
-![Ping command](https://github.com/Mittelbots/mido-website/blob/deb7388c8ce8b3184cc27d52ff75f3e53de83c9b/git_docs/img/ping_example.png)
-
-***
-
-### 📌 /resetcount
-> If you have problems with the bot and buttons don't work as usual try this command and may fix it by yourself.
+![Reset count command](https://github.com/Mittelbots/mido-website/blob/758e4ad9076dc4fa15b1ca56e094cadebcdf906c/git_docs/img/resetcount_example.png)
 
 ***
 
@@ -53,15 +48,21 @@
 ### ⚙️ changelang `String` : `Required`
 > Change your preffered language for your current guild.
 
+![changelang command](https://github.com/Mittelbots/mido-website/blob/758e4ad9076dc4fa15b1ca56e094cadebcdf906c/git_docs/img/settings_changelang_example.png)
+
 ***
 
 ### ⚙️ setlogchannel `Channel` : `Required`
 > You want to see what your team are doing? Set up the built-in Log and get a message when a task gets created, delted or updated.
 
+![setlogchannel command](https://github.com/Mittelbots/mido-website/blob/758e4ad9076dc4fa15b1ca56e094cadebcdf906c/git_docs/img/settings_setlogchannel_example.png)
+
 ***
 
 ### ⚙️ removelogchannel
 > You choose the wrong channel or dont want the logs anymore? There you go!
+
+![removelogchannel command](https://github.com/Mittelbots/mido-website/blob/758e4ad9076dc4fa15b1ca56e094cadebcdf906c/git_docs/img/settings_removelogchannel_example.png)
 
 ***
 
@@ -82,3 +83,5 @@
 > [viewguildarchiv] -> `Boolean` : `Required`
 
 > [editguildarchiv] -> `Boolean` : `Required`
+
+![permissions command](https://github.com/Mittelbots/mido-website/blob/758e4ad9076dc4fa15b1ca56e094cadebcdf906c/git_docs/img/settings_permissions_example.png)
