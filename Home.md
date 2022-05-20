@@ -3,6 +3,6 @@
 
 # Documentation Overview
 
-### [Commands overview & usage](https://github.com/Mittelbots/mido-website/wiki/Commands-overview-&-usage)
+### [🔧 Commands overview & usage](https://github.com/Mittelbots/mido-website/wiki/Commands-overview-&-usage)
 
-### [Tutorial](https://github.com/Mittelbots/mido-website/wiki/Tutorial)
+### [📖 Tutorial](https://github.com/Mittelbots/mido-website/wiki/Tutorial)
