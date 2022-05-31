@@ -1,7 +1,10 @@
 # **All commands you can use with the bot**
 > Note that you may not be able to use some commands because of permissions set.
 
-### 📌 !todo [@mention]
+#### All Commands:
+[!todo](#todo), [/archive](#archive), [/ping](#ping), [/resetcount](#resetcount), [/settings](#settings)
+
+### 📌 !todo [@mention] <a name="todo"></a>
 > This is the main command of the bot. Type the command and the bot will send you a message with all further informations
 
 > You can add one mention to see others todo tasks
@@ -10,7 +13,7 @@
 ***
 ## Slashcommands
 
-### 📌 /archive [isGuild]
+### 📌 /archive [isGuild] <a name="archive"></a>
 > View your personal or the guild archive. The archive is a place for all deleted tasks.
 
 ![archive user command](https://github.com/Mittelbots/mido-website/blob/deb7388c8ce8b3184cc27d52ff75f3e53de83c9b/git_docs/img/archive_user_example.png)
@@ -26,21 +29,21 @@
 
 ***
 
-### 📌 /ping 
+### 📌 /ping <a name="ping"></a>
 > If you have problems with the bot, you may check the ping before spamming the support chat.
 
 ![Ping command](https://github.com/Mittelbots/mido-website/blob/deb7388c8ce8b3184cc27d52ff75f3e53de83c9b/git_docs/img/ping_example.png)
 
 ***
 
-### 📌 /resetcount
+### 📌 /resetcount <a name="resetcount"></a>
 > If you have problems with the bot and buttons don't work as usual try this command and may fix it by yourself.
 
 ![Reset count command](https://github.com/Mittelbots/mido-website/blob/758e4ad9076dc4fa15b1ca56e094cadebcdf906c/git_docs/img/resetcount_example.png)
 
 ***
 
-## ⚙️ Settings
+## ⚙️ Settings <a name="settings"></a>
 >! This is only accessable with administration permissions inside your guild.
 
 ***
